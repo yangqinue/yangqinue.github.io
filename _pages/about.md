@@ -49,7 +49,7 @@ I expect to graduate in <strong>2027</strong>, with flexibility in my graduation
 - *2025.05*: Received the 2025 UConn Predoctoral Award.
 - *2023.01*: Joined the University of Connecticut as a Ph.D. student.
 
-# 📝 Publications
+# 📝 Selected Publications
 
 - <span class="badge" style="vertical-align: top;">USENIX Security'26</span> **What the Eyes See, the LLMs Miss: Exploiting Human Perception for Adversarial Text Attacks**  
   **Qin Yang\***, Lu Malloy\*, Joshua Lee, Xiaohan Chang, Meisam Mohammady, Doowon Kim and Yuan Hong  
