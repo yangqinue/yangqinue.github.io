@@ -35,7 +35,7 @@ Previously, I worked as a Research and Algorithm Engineer at iFlytek, developing
 </p>
 
 <p>
-I expect to graduate in <strong>May 2027</strong>, with flexibility in my graduation timeline, and am seeking <strong>research internships and full-time opportunities in 2027</strong> in AI security, privacy, and trustworthy machine learning.
+I expect to graduate in <strong>2027</strong>, with flexibility in my graduation timeline, and am seeking <strong>research internships and full-time opportunities in 2027</strong> in AI security, privacy, and trustworthy machine learning.
 </p>
 
 # 🔥 News
